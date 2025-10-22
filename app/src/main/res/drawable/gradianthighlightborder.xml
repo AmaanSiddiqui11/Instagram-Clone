@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--background for the border-->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="50dp"/>
+            <gradient
+                android:angle="50"
+                android:centerColor="#F0EBEB"
+                android:endColor="#F0EBEB"
+                android:startColor="#F0EBEB"
+
+                android:type="linear"/>
+        </shape>
+    </item>
+    <!-- inner padding to visible border-->
+    <item
+        android:left="6dp"
+        android:right="6dp"
+        android:top="6dp"
+        android:bottom="6dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="50dp"/>
+
+
+
+
+        </shape>
+
+
+    </item>
+
+
+
+
+</layer-list>

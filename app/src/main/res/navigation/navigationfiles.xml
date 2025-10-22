@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigationfiles"
+    app:startDestination="@id/home">
+    <fragment
+        android:id="@+id/search"
+        android:name="com.example.instagramclone.fragment.searchFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_search" >
+        <action
+            android:id="@+id/action_search_to_add"
+            app:destination="@id/add" />
+    </fragment>
+    <fragment
+        android:id="@+id/add"
+        android:name="com.example.instagramclone.fragment.AddFragment"
+        android:label="fragment_add"
+        tools:layout="@layout/fragment_add" >
+        <action
+            android:id="@+id/action_add_to_reel"
+            app:destination="@id/reel" />
+    </fragment>
+    <fragment
+        android:id="@+id/reel"
+        android:name="com.example.instagramclone.fragment.reelFragment"
+        android:label="fragment_reel"
+        tools:layout="@layout/personalreel" >
+        <action
+            android:id="@+id/action_reel_to_profile"
+            app:destination="@id/profile" />
+    </fragment>
+    <fragment
+        android:id="@+id/profile"
+        android:name="com.example.instagramclone.PersonalProfile"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_personal_profile" />
+    <fragment
+        android:id="@+id/home"
+        android:name="com.example.instagramclone.fragment.HomeFragment"
+        android:label="fragment_home2"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_search"
+            app:destination="@id/search" />
+    </fragment>
+</navigation>
